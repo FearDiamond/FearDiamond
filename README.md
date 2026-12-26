@@ -1,4 +1,4 @@
 - I’m Logan
-- I develop projects for fun!
+- I develop projects for fun
 - I also develop software for businesses to use internally
 - Email at: logan@fearstudios.net
